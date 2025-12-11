@@ -1,0 +1,3 @@
+# Agents
+
+Agents are autonomous or semi-autonomous programs designed to perform specific tasks or functions. They can operate independently or collaboratively to achieve goals, often using artificial intelligence, machine learning, or predefined rules. Agents are widely used in various fields such as automation, robotics, software development, and customer service to enhance efficiency and decision-making.
